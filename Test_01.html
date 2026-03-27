@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./Test_01.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-container">
+        <h3>Thông tin Sinh viên</h3>
+        <div class="form-group">
+          <label>Mã SV:</label>
+          <input type="text" id="studentId" />
+        </div>
+        <div class="form-group">
+          <label>Họ tên:</label>
+          <input type="text" id="studentName" />
+        </div>
+        <div class="form-group">
+          <label>Email:</label>
+          <input type="email" id="studentEmail" />
+        </div>
+        <div class="form-group">
+          <label>Score:</label>
+          <input type="number" id="studentScore" />
+        </div>
+        <button id="btnAdd">Thêm mới</button>
+      </div>
+
+      <div class="list-container">
+        <h3>Danh sách Sinh viên</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Mã SV</th>
+              <th>Họ tên</th>
+              <th>Email</th>
+              <th>Score</th>
+              <th>Result</th>
+            </tr>
+          </thead>
+          <tbody id="listStudent"></tbody>
+        </table>
+      </div>
+    </div>
+    <script src="./Test_01.js"></script>
+  </body>
+</html>
